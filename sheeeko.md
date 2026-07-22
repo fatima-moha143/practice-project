@@ -27,3 +27,8 @@ Cashar: Dulqaadku wuxuu dhalaa miro wanaagsan.
 
 Arday ayaa ku dhacay imtixaan. Macallinkiisii wuxuu ku yiri, "Guuldarradu waa cashar, ma aha dhammaad." Ardaygii wuu dadaalay, wuxuuna noqday kii ugu fiicnaa fasalka.
 Cashar: Guuldarradu waa fursad wax lagu barto
+
+7. Shimbirta
+
+Shimbir yar ayaa ka baqaysay inay duusho. Hooyadeed ayaa ku dhiirrigelisay inay isku daydo. Markii ay duushay ayay ogaatay inay awooddo.
+Cashar: Kalsooni ayaa furta albaabka guush
