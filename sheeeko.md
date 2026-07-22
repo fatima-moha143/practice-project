@@ -14,3 +14,7 @@ Laba saaxiib ayaa safar galay. Mid ayaa dhacay, kan kalena wuu caawiyay. Markii 
 Sheeko 4 – Guusha
 
 Wiil sabool ah ayaa maalin kasta hal saac wax akhrin jiray. Toban sano kadib, wuxuu noqday injineer. Guushu ma aha nasiib, waa dulqaad iyo dadaal.
+
+Sheeko 5 – Kalsoonida
+
+Gabar ayaa ka baqi jirtay inay hadasho. Maalin ayay isku dayday hal jeer. Halkaas ayay ka bilowday kalsoonideedii, waxayna noqotay qof si geesinimo leh u hadla.
