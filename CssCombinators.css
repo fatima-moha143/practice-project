@@ -1,0 +1,29 @@
+
+/* css descnd */
+.blog-post .author{
+    font-weight: bold;
+}
+/* child combinator */
+.blog-post > .title{
+    color: green;
+
+}
+/* adjecent sibling+  wee siman yhin h1 p folow by wye */
+.blog-post .title + p{
+    font-style:oitalic;
+
+
+}
+/* general sibling */pkjl yihypost .meta ~ .content{
+   background-color: aquamarine;
+    
+
+}
+.blog-post .meta ~ .content {
+    background-color: red;
+}
+
+.blog-post .content p {
+    color: red;
+    font-size: 15px;
+}
