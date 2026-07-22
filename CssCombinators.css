@@ -1,7 +1,7 @@
 
 /* css descnd */
 .blog-post .author{
-    font-weight: bold;
+    font-weight: italic;
     color: blue;
 }
 /* child combinator */
