@@ -6,7 +6,7 @@
 }
 /* child combinator */
 .blog-post > .title{
-    color: green;
+    color: yellow;
 
 }
 /* adjecent sibling+  wee siman yhin h1 p folow by wye */
