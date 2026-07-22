@@ -18,3 +18,8 @@ Wiil sabool ah ayaa maalin kasta hal saac wax akhrin jiray. Toban sano kadib, wu
 Sheeko 5 – Kalsoonida
 
 Gabar ayaa ka baqi jirtay inay hadasho. Maalin ayay isku dayday hal jeer. Halkaas ayay ka bilowday kalsoonideedii, waxayna noqotay qof si geesinimo leh u hadla.
+
+5. Beeraleyga
+
+Beeraley ayaa maalin kasta waraabin jiray beer yar. Dadku way ku qosleen, laakiin markii goosashada la gaaray isaga ayaa helay dalag badan.
+Cashar: Dulqaadku wuxuu dhalaa miro wanaagsan.
