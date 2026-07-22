@@ -10,3 +10,7 @@ Geed yar ayaa ka cawday dabaysha. Geed weyn ayaa yiri, "Dabayshu kuma jabiso, ee
 Sheeko 3 – Saaxiibtinimo
 
 Laba saaxiib ayaa safar galay. Mid ayaa dhacay, kan kalena wuu caawiyay. Markii la weydiiyay sababta, wuxuu yiri, "Saaxiib dhab ah wuxuu kula jooga marka ay dhib jirto."
+
+Sheeko 4 – Guusha
+
+Wiil sabool ah ayaa maalin kasta hal saac wax akhrin jiray. Toban sano kadib, wuxuu noqday injineer. Guushu ma aha nasiib, waa dulqaad iyo dadaal.
