@@ -11,7 +11,7 @@
 }
 /* adjecent sibling+  wee siman yhin h1 p folow by wye */
 .blog-post .title + p{
-    font-style:oitalic;
+    font-style:italic;
 
 
 }
