@@ -2,6 +2,7 @@
 /* css descnd */
 .blog-post .author{
     font-weight: bold;
+    color: blue;
 }
 /* child combinator */
 .blog-post > .title{
