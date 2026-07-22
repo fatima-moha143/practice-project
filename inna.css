@@ -149,7 +149,7 @@ footer{
 }
 
 .footer-box a{
-    display: block;
+    display: relative;
     text-decoration: none;
     color: white;
     margin: 5px 0;
