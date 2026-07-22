@@ -32,3 +32,8 @@ Cashar: Guuldarradu waa fursad wax lagu barto
 
 Shimbir yar ayaa ka baqaysay inay duusho. Hooyadeed ayaa ku dhiirrigelisay inay isku daydo. Markii ay duushay ayay ogaatay inay awooddo.
 Cashar: Kalsooni ayaa furta albaabka guush
+
+8. Ganacsadaha
+
+Nin ganacsade ah ayaa ganacsigiisii waayay. Halkii uu quusan lahaa, ayuu dib u bilaabay. Dhowr sano kadib wuxuu noqday ganacsade guuleystay.
+Cashar: Guushu waxay u baahan tahay sabir iyo isku day mar kal
