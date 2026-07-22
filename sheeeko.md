@@ -6,3 +6,7 @@ wali wuu socda
 Sheeko 2 – Geedkii Yar
 
 Geed yar ayaa ka cawday dabaysha. Geed weyn ayaa yiri, "Dabayshu kuma jabiso, ee way ku xoogaysiisaa." Sanado kadib geedkii yaraa wuxuu noqday geed adag.
+
+Sheeko 3 – Saaxiibtinimo
+
+Laba saaxiib ayaa safar galay. Mid ayaa dhacay, kan kalena wuu caawiyay. Markii la weydiiyay sababta, wuxuu yiri, "Saaxiib dhab ah wuxuu kula jooga marka ay dhib jirto."
