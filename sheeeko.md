@@ -23,3 +23,7 @@ Gabar ayaa ka baqi jirtay inay hadasho. Maalin ayay isku dayday hal jeer. Halkaa
 
 Beeraley ayaa maalin kasta waraabin jiray beer yar. Dadku way ku qosleen, laakiin markii goosashada la gaaray isaga ayaa helay dalag badan.
 Cashar: Dulqaadku wuxuu dhalaa miro wanaagsan.
+6. Macallinka
+
+Arday ayaa ku dhacay imtixaan. Macallinkiisii wuxuu ku yiri, "Guuldarradu waa cashar, ma aha dhammaad." Ardaygii wuu dadaalay, wuxuuna noqday kii ugu fiicnaa fasalka.
+Cashar: Guuldarradu waa fursad wax lagu barto
