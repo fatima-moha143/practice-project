@@ -108,7 +108,7 @@ nav ul li a:hover{
 }
 
 .house1:hover, .house2:hover, .house3:hover{
-    transform: translateY(-8px);
+    transform: translateY(-9px);
 }
 .houseCard img{
     width: 100%;
