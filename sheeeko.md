@@ -37,3 +37,5 @@ Cashar: Kalsooni ayaa furta albaabka guush
 
 Nin ganacsade ah ayaa ganacsigiisii waayay. Halkii uu quusan lahaa, ayuu dib u bilaabay. Dhowr sano kadib wuxuu noqday ganacsade guuleystay.
 Cashar: Guushu waxay u baahan tahay sabir iyo isku day mar kal
+
+kus o dhawa bege kaan 
