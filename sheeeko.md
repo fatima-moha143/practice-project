@@ -42,3 +42,4 @@ kus o dhawa bege kaan
 
 magac 
 1 sahro 
+caisha
