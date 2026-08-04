@@ -1,10 +1,10 @@
-name: Hello Workflow
+name: Assignment 2 
 
 on:
   push:
 
 jobs:
-  hello:
+  say-hello:
     runs-on: ubuntu-latest
 
     steps:
@@ -12,5 +12,5 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Count files
-        run: |
+        run: | 
           echo "Hello ${{ vars.STUDENT_NAME }}, your files count are $(find . -type f | wc -l)"
